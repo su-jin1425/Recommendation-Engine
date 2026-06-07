@@ -1,0 +1,2 @@
+Use `alembic revision --autogenerate -m "message"` after changing SQLAlchemy models.
+
